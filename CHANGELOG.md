@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.3](https://github.com/GoogleCloudDataproc/dataproc-spark-connect-python/compare/v1.0.2...v1.0.3) (2026-02-18)
+
+
+### Documentation
+
+* Document all builder methods ([#178](https://github.com/GoogleCloudDataproc/dataproc-spark-connect-python/issues/178)) ([b596df7](https://github.com/GoogleCloudDataproc/dataproc-spark-connect-python/commit/b596df72445bbec391053384eb7c53eea9c29abe))
+
 ## [1.0.2](https://github.com/GoogleCloudDataproc/dataproc-spark-connect-python/compare/v1.0.1...v1.0.2) (2026-02-04)
 
 
